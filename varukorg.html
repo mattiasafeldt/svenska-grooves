@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om oss | Svenska Grooves</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/svenska-grooves-logo.svg" alt="Svenska Grooves – startsida">
+        </a>
+        <nav aria-label="Huvudmeny">
+            <ul>
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="skivor.html">Skivor</a></li>
+                <li><a href="om-oss.html" aria-current="page">Om oss</a></li>
+                <li><a href="varukorg.html">Varukorg</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Din varukorg</h1>
+        <p>Exempelvarukorg för demobutik.</p>
+        <div class="cart-layout">
+            <section>
+               <h2>Skivor i varukorgen</h2>
+               <ul class="cart-list">
+                <li>
+                    <a href="chattanooga.html">
+                        <picture>
+                            <source srcset="images/chattanooga.webp" type="image/webp">
+                            <img src="images/chattanooga.jpg" alt="" width="80" height="80">
+                        </picture>
+                        Stoppa Pressarna
+                    </a>
+                    <p>1 st · <strong>49 kr</strong></p>
+                </li>
+                <li>
+                    <a href="loffe.html">
+                        <picture>
+                            <source srcset="images/loffe.webp" type="image/webp">
+                            <img src="images/loffe.jpg" alt="" width="80" height="80">
+                        </picture>
+                        Funky Loffe EP
+                    </a>
+                    <p>1 st · <strong>249 kr</strong></p>
+                </li>
+               </ul>
+               <a href="skivor.html">← Fortsätt handla</a>
+            </section>
+            <section>
+                <h2>Ordersammanfattning</h2>
+                <dl>
+                    <dt>Delsumma</dt>
+                    <dd><strong>298 kr</strong></dd>
+                </dl>
+                <button type="button">Till kassan</button>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer" aria-label="Sidfot">
+        <div>
+            <a href="index.html">
+                <img src="images/svenska-grooves-logo.svg" alt="Svenska Grooves – Startsida">
+            </a>
+            <p>Ett handplockat urval av svenska dängor på vinyl.</p>
+        </div>
+        <nav aria-label="sidfot-navigation">
+            <h2 id="footer-nav">Hitta på sidan</h2>
+            <ul>
+                <li>
+                    <a href="index.html">Hem</a>
+                </li>
+                <li>
+                    <a href="skivor.html">Skivor</a>
+                </li>
+                <li>
+                    <a href="varukorg.html" aria-current="page">Varukorg</a>
+                </li>
+            </ul>
+        </nav>
+        <nav aria-label="sidfot-butik">
+            <h2 id="footer-shop">Om butiken</h2>
+            <ul>
+                <li>
+                    <a href="om-oss.html">Om oss</a>
+                </li>
+                <li>
+                    <a href="om-oss.html#contact">Kontakt</a>
+                </li>
+            </ul>
+        </nav>
+        <section aria-label="sidfot-tips">
+            <h2 id="footer-tips">Jag vill ha tips från Svenska Grooves</h2>
+            <form>
+                <label for="email">E-postadress</label>
+                <input type="email" placeholder="namn@exempel.se">
+                <button type="button">Prenumerera</button>
+            </form>
+        </section>
+        <hr>
+        <p>Design och utveckling av Mattias Åfeldt</p>
+    </footer>
+    
+</body>
+</html>
