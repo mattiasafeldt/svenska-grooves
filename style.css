@@ -136,6 +136,9 @@ a {
     font-weight: 400;
     text-underline-offset: 3px;
 }
+.hero-loffe a:hover, .hero-loffe a:focus-visible {
+    color: #87364a;
+}
 
 /* CSS för utvalda skivor */
 
@@ -178,4 +181,30 @@ a {
 }
 .featured-records li a:hover h3, .featured-records li a:focus-visible h3 {
     text-decoration: underline;
+}
+
+/* CSS för Bakom skivbacken */
+
+.about {
+    background-color: #fff5e7;
+    padding: 28px 20px;
+}
+.about h2 {
+    margin: 0 0 12px;
+    font-size: 30px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    line-height: 1.2;
+    font-weight: 800;
+}
+.about p {
+    line-height: 1.5;
+    font-size: 16px;
+    margin: 0 0 16px;
+}
+.about a {
+    font-weight: 600;
+    text-underline-offset: 3px;
+}
+.about a:hover, .about a:focus-visible {
+    color: #87364a;
 }
