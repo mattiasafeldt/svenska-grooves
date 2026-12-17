@@ -8,3 +8,80 @@ body {
     color: #541f2b;
     line-height: 1.5;
 }
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+a {
+    color: inherit;
+}
+/* CSS för sidhuvud */
+.site-header {
+    display: grid;
+    align-items: center;
+    min-height: 72px;
+    background: #541f2b;
+    color: #fff5e7;
+    padding: 12px 20px;
+    gap: 0;
+    position: relative;
+}
+.site-header img {
+    width: 240px;
+}
+.site-header ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.site-header a[aria-current="page"] {
+    font-weight: 700;
+}
+.site-header nav a {
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+    text-decoration-color: #d6ad78;
+}
+.site-header nav a:hover, .site-header nav a:focus-visible {
+    text-decoration-thickness: 2px;
+}
+.mobile-menu summary {
+    top: 15px;
+    position: absolute;
+    right: 20px;
+    align-items: center;
+    display: flex;
+    list-style: none;
+    cursor: pointer;
+    min-height: 44px;
+}
+.mobile-menu[open] nav {
+    margin-top: 12px;
+}
+.mobile-menu ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+}
+.mobile-menu nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    text-align: center;
+    min-height: 48px;
+}
+.site-header > a {
+    max-width: calc(100% - 88px);
+    margin-inline-start: -25px;
+}
+/* CSS för hero */
+.hero {
+    display: grid;
+    gap: 25px;
+    background: #fff5e7;
+}
