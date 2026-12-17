@@ -208,3 +208,68 @@ a {
 .about a:hover, .about a:focus-visible {
     color: #87364a;
 }
+/* CSS för sidfot */
+.site-footer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background-color: #541f2b;
+    color: #fff5e7;
+    gap: 24px 16px;
+    padding: 24px 20px;
+}
+.site-footer img {
+    width: 240px;
+    margin-inline-start: -20px;
+    
+}
+.site-footer h2 {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+.site-footer > :not(nav) {
+    grid-column: 1 / -1;
+}
+.site-footer p {
+    font-size: 14px;
+    margin: 0;
+}
+.site-footer ul {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.site-footer nav a {
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+}
+.site-footer label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.site-footer input, .site-footer button {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 4px;
+    padding: 8px 12px;
+    min-height: 40px;
+    font: inherit;
+}
+.site-footer button {
+    font-weight: 600;
+    color: #541f2b;
+    background-color: #fff5e7;
+    margin: 12px 0 8px;
+}
+.site-footer hr {
+    margin: 0;
+    border: 0;
+    border-top: 1px solid #d5bdc0;
+    width: 100%;
+}
+.site-footer-bottom {
+    color: #fff;
+}
