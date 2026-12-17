@@ -154,7 +154,7 @@ a {
 .featured-records img {
     width: 100%;
     height: auto;
-    border-left: 3px solid #541f2b;
+    border-left: 4px solid #541f2b;
 }
 .featured-records ul {
     display: grid;
