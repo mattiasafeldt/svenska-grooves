@@ -42,9 +42,11 @@ a {
     font-weight: 700;
 }
 .site-header nav a {
-    text-underline-offset: 5px;
-    text-decoration-thickness: 1px;
-    text-decoration-color: #d6ad78;
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    text-decoration: none;
+    font-size: 1rem;
 }
 .site-header nav a:hover, .site-header nav a:focus-visible {
     text-decoration-thickness: 2px;
@@ -64,16 +66,20 @@ a {
 }
 .mobile-menu ul {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 0;
 }
 .mobile-menu nav a {
     display: flex;
-    justify-content: center;
     align-items: center;
     font-size: 1rem;
     text-align: center;
     min-height: 48px;
+    padding-inline: 10px;
+    padding-block: 4px 0;
+}
+.mobile-menu li {
+    border-bottom: 1px solid #d6ad78;
 }
 .site-header > a {
     max-width: calc(100% - 88px);
