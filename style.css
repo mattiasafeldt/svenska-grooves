@@ -77,9 +77,10 @@ a {
     min-height: 48px;
     padding-inline: 10px;
     padding-block: 4px 0;
+    color: #fff5e7;
 }
 .mobile-menu li {
-    border-bottom: 1px solid #d6ad78;
+    border-bottom: 1px solid #d5bdc0;
 }
 .site-header > a {
     max-width: calc(100% - 88px);
@@ -249,7 +250,13 @@ a {
 .site-footer nav a {
     text-underline-offset: 3px;
     text-decoration-thickness: 1px;
-    text-decoration-color: #d6ad78;
+    text-decoration-color: #d5bdc0;
+}
+.site-footer nav a, .site-footer a {
+    transition: color 170ms ease 70ms;
+}
+.site-header nav a:hover, .site-header nav a:focus-visible, .site-footer a:hover, .site-footer a:focus-visible {
+    color: #d6ad78
 }
 .site-footer label {
     display: block;
@@ -270,6 +277,7 @@ a {
     color: #541f2b;
     background-color: #fff5e7;
     margin: 12px 0 8px;
+    cursor: pointer;
 }
 .site-footer hr {
     margin: 0;
@@ -351,4 +359,86 @@ a {
     text-align: center;
     text-decoration: none;
     border-radius: 6px;
+}
+/* CSS för produktsida */
+.product {
+    padding: 20px;
+}
+.product picture {
+    display: block;
+    margin-top: 18px;
+}
+.product picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.product-info {
+    margin-top: 20px;
+}
+.product-info > h1 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0 0 4px;
+}
+.product-info > h1 + p {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+.product-info > h1 + p + p {
+    font-size: 28px;
+    margin: 0 0 12px;
+    line-height: 1.2;
+}
+.product-info > button {
+    width: 100%;
+    border: 0;
+    background-color: #87364a;
+    color: #fff;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: 600;
+    padding: 10px 16px;
+    min-height: 48px;
+    cursor: pointer;
+}
+.product-info > h2 {
+    margin: 20 0 6px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 22px;
+    line-height: 1.2;
+}
+.product-info > h2 + p {
+    margin: 0;
+    line-height: 1.2;
+}
+.product-info > dl {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0,3fr);
+    line-height: 1.4;
+    font-size: 16px;
+    gap: 10px 12px;
+    margin: 16px 0 0;
+}
+.product-info dt {
+    font-weight: 600;
+}
+.product-info dd {
+    margin: 0;
+}
+.product-back {
+    margin: 16px 20px 0;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1rem;
+    text-underline-offset: 3px;
+}
+/* CSS för röda knappar */
+.red-button {
+    transition: background-color 170ms ease 70ms;
+}
+.red-button:hover {
+    background-color: #6f293c;
 }
