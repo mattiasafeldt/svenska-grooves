@@ -243,6 +243,7 @@ a {
 .site-footer nav a {
     text-underline-offset: 3px;
     text-decoration-thickness: 1px;
+    text-decoration-color: #d6ad78;
 }
 .site-footer label {
     display: block;
@@ -272,4 +273,56 @@ a {
 }
 .site-footer-bottom {
     color: #fff;
+}
+.records {
+    padding: 0;
+}
+.records h1 {
+    margin: 0;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+.records-intro {
+    background-color: #fff5e7;
+    padding: 32px 20px 24px;
+    margin: 0;
+}
+.records-intro p {
+    margin: 12px 0 0;
+}
+.records .record-list {
+    padding: 24px 20px 32px;
+}
+.record-list {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 24px 20px 32px;
+    list-style: none;
+    gap: 24px 16px;
+}
+.record-list img {
+    width: 100%;
+    display: block;
+    border-left: 4px solid #541f2b;
+    height: auto;
+}
+.record-list h2 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 8px 0 2px;
+}
+.record-list p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+}
+.record-list p + p {
+    margin-top: 6px;
+}
+.record-list strong {
+    font-size: 16px;
 }
