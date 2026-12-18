@@ -274,6 +274,7 @@ a {
 .site-footer-bottom {
     color: #fff;
 }
+/* CSS för sidan Skivor */
 .records {
     padding: 0;
 }
@@ -325,4 +326,23 @@ a {
 }
 .record-list strong {
     font-size: 16px;
+}
+.record-list > li {
+    display: flex;
+    flex-direction: column;
+}
+.record-list li p:last-of-type {
+    margin-bottom: 8px;
+}
+.record-button {
+    width: 100%;
+    padding-inline: 8px;
+    margin-top: auto;
+    background-color: #87364a;
+    color: #fff;
+    display: block;
+    padding: 10px 8px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
 }
