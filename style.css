@@ -48,6 +48,9 @@ a {
     text-decoration: none;
     font-size: 1rem;
 }
+.site-header > .nav-desktop {
+    display: none;
+}
 .site-header nav a:hover, .site-header nav a:focus-visible {
     text-decoration-thickness: 2px;
 }
@@ -652,7 +655,7 @@ a {
         padding-inline: 40px;
         min-height: 85px;
     }
-    .nav-desktop {
+    .site-header > .nav-desktop {
         display: block;
         justify-self: end;
     }
@@ -703,4 +706,48 @@ a {
         min-height: 44px;
         margin: 0;
     }
+    /* CSS för Skivor */
+    .record-list {
+        display: flex;
+        gap: 25px;
+        padding-inline: 40px;
+    }
+    .records-intro {
+        padding-inline: 40px;
+    }
+    .record-list > li {
+        flex: 1;
+        min-width: 0;
+    }
+    /* CSS för produktsidor i desktop */
+    .product {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+        padding-inline: 40px;
+    }
+    .product > picture, .product > .product-info {
+        flex: 1;
+        margin-top: 0;
+        min-width: 0;
+    }
+    .product > picture {
+        max-width: 500px;
+    }
+    .product-info > h1 {
+        font-size: 45px;
+    }
+    .product-info > button {
+        width: auto;
+        padding-inline: 30px;
+    }
+    .product-info > dl {
+        column-gap: 25px;
+        max-width: 430px;
+    }
+    .product-back {
+        margin-inline: 40px;
+    }
+    /* CSS för Om oss och Kontakt */
+
 }
