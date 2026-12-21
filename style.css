@@ -493,6 +493,10 @@ a {
     resize: vertical;
     min-height: 120px;
 }
+.about-contact input:focus, .about-contact textarea:focus {
+    border-color: #87364a;
+    outline: none;
+}
 .about-contact button {
     width: 100%;
     color: #fff;
@@ -595,4 +599,74 @@ a {
     min-height: 44px;
     text-underline-offset: 3px;
     font-weight: 600;
+}
+/* CSS för större skärmar */
+
+@media (min-width: 900px) {
+    /* CSS för hero */
+    .hero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 48px;
+        padding: 55px 40px;
+    }
+    .hero h1 {
+        font-size: clamp(55px, 7vw, 105px);
+    }
+    .hero-loffe {
+        align-items: center;
+        gap: 20px;
+        padding: 24px;
+        grid-template-columns: 42% 1fr;
+    }
+    .hero-loffe img {
+        width: 100%;
+        height: auto;
+    }
+    .hero-loffe h2 {
+        font-size: 1.5rem;
+    }
+    .hero-loffe p {
+        font-size: 1.25rem;
+    }
+    /* CSS för utvalda skivor */
+    .featured-records {
+        padding-inline: 40px;
+    }
+    .featured-records ul {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+    .about {
+        padding: 48px 40px;
+    }
+    .about p {
+        max-width: 60ch;
+    }
+    /* CSS för sidhuvud och navigering */
+    .site-header > details.mobile-menu {
+        display: none;
+    }
+    .site-header {
+        grid-template-columns: auto 1fr;
+        padding-inline: 40px;
+        min-height: 85px;
+    }
+    .nav-desktop {
+        display: block;
+        justify-self: end;
+    }
+    .nav-desktop ul {
+        display: flex;
+        gap: 25px;
+    }
+    .site-header > .logo {
+        max-width: none;
+        width: 300px;
+    }
+    .site-header > .logo img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
 }
