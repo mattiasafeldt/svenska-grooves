@@ -669,4 +669,38 @@ a {
         width: 100%;
         height: auto;
     }
+    /* CSS för sidfot och navigering */
+    .site-footer {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr 2fr;
+        align-items: start;
+        gap: 20px 24px;
+        padding: 40px;
+    }
+    .site-footer > div, .site-footer > nav, .site-footer > section {
+        grid-column: auto;
+    }
+    .site-footer > hr {
+        width: 100%;
+    }
+    .site-footer form {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px 10px;
+    }
+    .site-footer form > label {
+        grid-column: span 2;
+    }
+    .site-footer form > input {
+        min-width: 0;
+    }
+    .site-footer form > button {
+        width: auto;
+    }
+    .site-footer form > input, .site-footer form > button {
+        box-sizing: border-box;
+        height: 44px;
+        min-height: 44px;
+        margin: 0;
+    }
 }
