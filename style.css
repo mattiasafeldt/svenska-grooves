@@ -487,6 +487,7 @@ a {
     font: inherit;
     border-radius: 6px;
     min-height: 45px;
+    margin-bottom: 16px;
 }
 .about-contact textarea {
     resize: vertical;
@@ -502,4 +503,96 @@ a {
     padding: 10px 15px;
     font: inherit;
     min-height: 45px;
+}
+/* CSS för Varukorg */
+.cart-layout {
+    display: grid;
+    gap: 24px;
+}
+.cart-list {
+    padding: 0;
+    margin: 0 0 14px;
+    list-style: none;
+}
+.cart-list > li {
+    border-bottom: 1px solid #dfcbc5;
+    padding-block: 12px;
+}
+.cart-list > li > a {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    gap: 12px;
+    text-decoration: none;
+}
+.cart-list picture {
+    flex: 0 0 64px;
+}
+.cart-list img {
+    display: block;
+    height: auto;
+    width: 100%;
+}
+.card-list > li > p {
+    font-size: 0.800rem;
+    margin: 4px 0 0 80px;
+}
+.cart-page {
+    padding: 24px 20px 32px;
+}
+.cart-page > h1 {
+    margin: 0 0 8px;
+}
+.cart-page > p {
+    margin: 0 0 24px;
+}
+.cart-summary {
+    padding: 16px;
+    background-color: #fff5e7;
+    border: 1px solid #dfcbc5;
+    border-radius: 8px;
+}
+.cart-summary h2 {
+    font-size: 1.2rem;
+    margin: 0 0 16px;
+}
+.cart-summary dl {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    margin: 0 0 16px;
+}
+.cart-summary dd {
+    margin: 0;
+}
+.cart-summary button {
+    width: 100%;
+    border: 0;
+    border-radius: 6px;
+    min-height: 48px;
+    background-color: #87364a;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 16px;
+}
+.cart-list .cart-title {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.cart-list .cart-title, .cart-list .cart-meta {
+    display: block;
+}
+.cart-list .cart-meta {
+    font-weight: 400;
+    font-size: 0.900rem;
+    margin-top: 4px;
+}
+.cart-continue {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-underline-offset: 3px;
+    font-weight: 600;
 }
