@@ -439,6 +439,20 @@ a {
     font-size: 1rem;
     text-underline-offset: 3px;
 }
+.product-video {
+    padding: 12px 20px 32px;
+}
+.product-video > h2 {
+    margin: 0 0 12;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+.product-video video {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 6px;
+}
 /* CSS för röda knappar */
 .red-button {
     transition: background-color 170ms ease 70ms;
@@ -768,6 +782,12 @@ a {
     }
     .product-back {
         margin-inline: 40px;
+    }
+    .product-video {
+        padding-inline: 40px;
+    }
+    .product-video video {
+        max-width: 500px;
     }
     /* CSS för Om oss och Kontakt */
     .about-page {
