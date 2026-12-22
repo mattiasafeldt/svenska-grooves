@@ -38,7 +38,8 @@ a {
     padding: 0;
     list-style: none;
 }
-.site-header a[aria-current="page"] {
+.site-header a[aria-current="page"], .site-footer a[aria-current="page"] {
+    color: #d6ad78;
     font-weight: 700;
 }
 .site-header nav a {
@@ -562,6 +563,9 @@ a {
 }
 .cart-page > h1 {
     margin: 0 0 8px;
+    font-size: 32px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    line-height: 1.1;
 }
 .cart-page > p {
     margin: 0 0 24px;
@@ -644,6 +648,10 @@ a {
     }
     .hero-loffe p {
         font-size: 1.25rem;
+    }
+    .hero-button {
+        font-weight: 500;
+        padding-inline: 40px;
     }
     /* CSS för utvalda skivor */
     .featured-records {
@@ -774,6 +782,20 @@ a {
         width: 100%;
         max-width: 650px;
         padding: 0;
+    }
+    /* CSS för Varukorg i desktop */
+    .cart-page {
+        padding-inline: 40px;
+        min-height: 480px;
+    }
+    .cart-layout {
+        display: grid;
+        grid-template-columns: 1fr 340px;
+        align-items: start;
+        gap: 40px;
+    }
+    .cart-page > h1 {
+        font-size: 40px;
     }
 
 
