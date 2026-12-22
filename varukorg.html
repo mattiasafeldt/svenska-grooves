@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-SG.png">
-    <script src="main.js" defer></script>
+    <script src="webshop.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -49,39 +49,17 @@
         <div class="cart-layout">
             <section>
                <h2>Skivor i varukorgen</h2>
-               <ul class="cart-list">
-                <li>
-                    <a href="chattanooga.html">
-                        <picture>
-                            <source srcset="images/chattanooga.webp" type="image/webp">
-                            <img src="images/chattanooga.jpg" alt="" width="80" height="80">
-                        </picture>
-                        <span>
-                        <span class="cart-title">Stoppa Pressarna</span> 
-                        <span class="cart-meta">1 st · <strong>49 kr</strong></span>
-                        </span>
-                    </a>
-                </li>
-                <li>
-                    <a href="loffe.html">
-                        <picture>
-                            <source srcset="images/loffe.webp" type="image/webp">
-                            <img src="images/loffe.jpg" alt="" width="80" height="80">
-                        </picture>
-                        <span>
-                        <span class="cart-title">Funky Loffe EP</span>    
-                        <span class="cart-meta">1 st · <strong>249 kr</strong></span>
-                        </span>
-                    </a>
-                </li>
-               </ul>
-               <a href="skivor.html" class="cart-continue">← Fortsätt handla</a>
+                <ul id="basket" class="cart-list"></ul>
+                <div class="actions">
+                <a href="skivor.html" class="cart-continue">← Fortsätt handla</a>
+                <button type="button" class="empty-button" onclick="emptyBasket()">Töm varukorg</button>
+                </div>
             </section>
             <section class="cart-summary">
                 <h2>Ordersammanfattning</h2>
                 <dl>
                     <dt>Delsumma</dt>
-                    <dd><strong>298 kr</strong></dd>
+                    <dd><strong class="total-sum">0 kr</strong></dd>
                 </dl>
                 <button type="button" class="red-button">Till kassan</button>
             </section>

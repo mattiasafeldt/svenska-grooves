@@ -595,6 +595,9 @@ a {
 .cart-page > p {
     margin: 0 0 24px;
 }
+.cart-page:not(:has(#basket .item-text)) .empty-button {
+    display: none;
+}
 .cart-summary {
     padding: 16px;
     background-color: #fff5e7;
@@ -643,6 +646,43 @@ a {
     align-items: center;
     min-height: 44px;
     text-underline-offset: 3px;
+    font-weight: 600;
+}
+.actions {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+#basket > .sum {
+    display: none;
+}
+#basket .item-text {
+    font-weight: 600;
+}
+#basket .item-cost {
+    font-weight: 700;
+}
+#notify p {
+    margin: 12px 0 0;
+    padding: 8px 12px;
+    background-color: #fff5e7;
+    border-radius: 6px;
+    width: fit-content;
+    display: none;
+}
+#notify.visible p {
+    display: block;
+}
+.empty-button {
+    min-height: 44px;
+    border: 1px solid #87364a;
+    border-radius: 6px;
+    padding: 8px 16px;
+    background-color: #fff;
+    color: #541f2b;
+    font: inherit;
+    cursor: pointer;
     font-weight: 600;
 }
 /* CSS för större skärmar */

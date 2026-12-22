@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-SG.png">
-    <script src="main.js" defer></script>
+    <script src="webshop.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -55,7 +55,8 @@
                 <h1>Funky Loffe EP</h1>
                 <p>Funky Loffe</p>
                 <p><strong>249 kr</strong></p>
-                <button type="button" class="red-button">Lägg i varukorg</button>
+                <button type="button" class="red-button" onclick="addToBasket(this, 'loffe', 'Funky Loffe EP', 249, 'images/loffe.jpg', true)">Lägg i varukorg</button>
+                <div id="notify" role="status"></div>
                 <h2>Om skivan</h2>
                 <p>Funky Loffe EP av Funky Loffe på LP.</p>
                 <dl>
