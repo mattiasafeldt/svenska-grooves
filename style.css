@@ -276,12 +276,23 @@ a {
     min-height: 40px;
     font: inherit;
 }
+.site-footer input[type="email"]:focus {
+    outline: 2px solid #d6ad78;
+}
+.site-footer input[type="email"]::placeholder {
+    color: #70565d;
+    opacity: 1;
+}
 .site-footer button {
     font-weight: 600;
     color: #541f2b;
     background-color: #fff5e7;
     margin: 12px 0 8px;
     cursor: pointer;
+    transition: background-color 170ms ease 70ms;
+}
+.site-footer button:hover {
+    background-color: #d6ad78;
 }
 .site-footer hr {
     margin: 0;
@@ -714,6 +725,11 @@ a {
         align-items: start;
         gap: 20px 24px;
         padding: 40px;
+    }
+    .site-footer > div > a > img {
+        width: 270px;
+        max-width: 100%;
+        height: auto;
     }
     .site-footer > div, .site-footer > nav, .site-footer > section {
         grid-column: auto;
