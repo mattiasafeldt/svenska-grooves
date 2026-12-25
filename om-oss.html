@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-SG.png">
     <script src="webshop.js" defer></script>
+    <script src="main.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -68,7 +69,7 @@
             <p>Funderar du över en pressning eller vill veta mer om skicket på en skiva?
                 Hör gärna av dig till oss via formuläret nedan, eller mejla oss direkt på <a href="mailto:kontakt@exempel.se">kontakt@exempel.se.</a>
             </p>
-            <form>
+            <form id="contact-form">
                 <label for="name">Namn</label>
                 <input type="text" id="name" name="namn" required>
                 <label for="email">E-postadress</label>
@@ -76,6 +77,7 @@
                 <label for="message">Fråga</label>
                 <textarea id="message" name="meddelande" rows="5" required></textarea>
                 <button type="submit" class="red-button">Skicka</button>
+                <p id="contact-status" role="status"></p>
             </form>
         </section>
     </main>
