@@ -61,22 +61,23 @@
                     <dt>Delsumma</dt>
                     <dd><strong class="total-sum">0 kr</strong></dd>
                 </dl>
-                <button type="button" class="red-button cart-checkout">Till leveransuppgifter</button>
+                <a href="#delivery-details" class="red-button cart-checkout">Till leveransuppgifter</a>
             </section>
         </div>
-        <section>
+        <section id="delivery-details">
             <h2>Leveransuppgifter</h2>
             <form>
                 <label for="name">Namn</label>
-                <input type="text" id="name">
+                <input type="text" id="name" required>
                 <label for="email">E-post</label>
-                <input type="email" id="email">
-                <label for="adress">Gatunamn</label>
-                <input type="text" id="adress">
+                <input type="email" id="email" required>
+                <label for="adress">Adress</label>
+                <input type="text" id="adress" required>
                 <label for="zip-code">Postnummer</label>
-                <input type="text" for="zip-code">
+                <input id="zip-code" inputmode="numeric" required>
                 <label for="city">Ort</label>
-                <input type="text" id="city">
+                <input type="text" id="city" required>
+                <button type="submit" class="red-button" style="cursor: pointer;">Slutför beställning</button>
             </form>
         </section>
     </main>

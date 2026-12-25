@@ -617,7 +617,10 @@ a {
 .cart-summary dd {
     margin: 0;
 }
-.cart-summary button {
+.cart-summary a.red-button {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
     width: 100%;
     border: 0;
     border-radius: 6px;
@@ -628,6 +631,7 @@ a {
     font-weight: 600;
     cursor: pointer;
     padding: 10px 16px;
+    text-decoration: none;
 }
 .cart-list .cart-title {
     text-decoration: underline;
@@ -676,14 +680,60 @@ a {
 }
 .empty-button {
     min-height: 44px;
-    border: 1px solid #87364a;
-    border-radius: 6px;
-    padding: 8px 16px;
+    padding: 0;
+    border: 0;
     background-color: #fff;
-    color: #541f2b;
+    color: inherit;
     font: inherit;
     cursor: pointer;
     font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+#delivery-details {
+    max-width: 480px;
+    margin-top: 32px;
+    background-color: #fff5e7;
+    border-radius: 6px;
+    padding: 20px;
+    border: 1px solid #dfcbc5;
+}
+#delivery-details h2 {
+    font-size: 1.25rem;
+    margin: 0 0 16;
+}
+#delivery-details label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+#delivery-details input {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    margin-bottom: 16px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #947b80;
+    background-color: #fff;
+    color: inherit;
+    font: inherit;
+    box-sizing: border-box;
+}
+#delivery-details input:focus {
+    outline: 2px solid #87364a;
+}
+#delivery-details button {
+    width: 100%;
+    display: block;
+    min-height: 44px;
+    border-radius: 6px;
+    background-color: #87364a;
+    color: #fff;
+    font-weight: 600;
+    font: inherit;
+    border: 0;
+    padding: 10px 16px;
 }
 /* CSS för större skärmar */
 
