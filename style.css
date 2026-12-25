@@ -735,6 +735,8 @@ a {
     border: 0;
     padding: 10px 16px;
 }
+/* Döljer formulär för leveransuppgifter om varukorg är tom */
+.cart-page:not(:has(#basket .item-text)) a[href='delivery-details'], .cart-page:not(:has(#basket .item-text)) #delivery-details { display: none; }
 /* CSS för större skärmar */
 
 @media (min-width: 900px) {
